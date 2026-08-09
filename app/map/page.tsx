@@ -1,2 +1,2 @@
-import { MapPage } from '@/components/data-pages'
-export default MapPage
+import { ThreatMapWorkspace } from '@/components/threat-map-workspace'
+export default ThreatMapWorkspace

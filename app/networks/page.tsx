@@ -1,2 +1,2 @@
-import { NetworksPage } from '@/components/data-pages'
-export default NetworksPage
+import { FraudNetworkWorkspace } from '@/components/fraud-network-workspace'
+export default FraudNetworkWorkspace
